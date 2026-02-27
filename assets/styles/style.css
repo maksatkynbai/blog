@@ -1,0 +1,162 @@
+
+body {
+  background: #fefbf1;
+}
+  
+.container {
+    max-width: 1056px;
+    margin: 0 auto;
+    padding: 0 27px;
+}
+
+/* HEADER */
+.header {
+  width: 100%;
+  top: 61px;
+
+}
+.header .container {
+  display: flex;
+}
+
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header__menu {
+  display: flex;
+  column-gap: 40px;
+}
+
+a {
+  text-decoration: none;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 150%;
+  color: #703412;
+}
+
+/* HERO */
+.hero__link {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 400%;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #703412;
+}
+.hero__title {
+  max-width: 848px;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 80px;
+  line-height: 110%;
+  color: #703412;
+}
+.hero__desc {
+   max-width: 571px;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  color: #703412;
+}
+
+
+/* CARDS */
+.card h3 {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 120%;
+  color: #703412;
+}
+.card p {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 150%;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: rgba(112, 52, 18, 0.72);
+}
+.grid {
+    display: grid;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+img {
+    border-radius: 8px;
+    width: 312px;
+    height: 310px;
+    box-shadow: 0 8px 30px 0 rgba(0,0,0,0.12);
+}
+
+
+/* FOOTER */
+.footer {
+    background: #114B3A;
+    color: white;
+    padding: 80px 0 40px;
+}
+
+.footer__top h2 {
+    max-width: 711px;     
+    margin-bottom: 60px;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 128%;
+    color: #fff;
+}
+
+.contact__label {
+    margin-bottom: 20px;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: #fff;
+}
+.tab {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 29px;
+  line-height: 132%;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.footer__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-bottom: 40px;
+}
+
+.footer__grid a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.footer__grid p {
+    font-size: 14px;
+    color: white;
+}
+.footer__line {
+  height: 1px;
+  background: rgba(255,255,255,0.16);
+}
+
+
+
+
+
